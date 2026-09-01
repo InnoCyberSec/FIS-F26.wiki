@@ -93,9 +93,11 @@
 <details>
 <summary><b>Refreshed the page, my report was not fully restored</b></summary>
 
-- Before refreshing, make sure the report content is saved to `README.md` (check `workshop` directory in IDE). It may take a second or so from the moment you make updates.
+- Before refreshing, make sure the report content is saved to `README.md` (check `workshop` directory in IDE). It may take a second or so from the moment you make updates, and you may need to refresh file system contents from the left panel in IDE.
 
 - The content is later loaded from the same README file on page load.
+
+- Make sure that you're using labenv from only one tab. Using more will create conflicts.
 </details>
 
 <details>
